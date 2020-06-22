@@ -36,9 +36,9 @@ _#Import Dataset_\
 
 ***
 
->_#Name of input and output Collumns_\
-`In.colName<-"Id"` _# collumn name of shapefile attribute where class values are available._\
-`Out.colName<-"Class ID"` _# collumn name of data frame to store shapefile attribute  class values._\
+>_#Name of input and output Columns_\
+`In.colName<-"Id"` _# column name of shapefile attribute where class values are available._\
+`Out.colName<-"Class ID"` _# column name of data frame to store shape file attribute  class values._\
 >\
 _#Extract data from image_\
 `trdPoly<-ExtractByPoly(img,poly.shp,In.colName,Out.colName)`\
